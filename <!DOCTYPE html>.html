@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kee sayangg aku ga?</title>
+</head>
+<body>
+
+    <h1>Hai cantikkk</h1>
+
+    <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTZhNmFwcTIyMDRiYXRpaGNiZGVhNTY3d2I2MGQ2b2JhMHNociZjdD1n/xT9DPldJHzZKtOnEn6/giphy.gif" width="200">
+
+    <h1>kee sayangg aku gaaa?</h1>
+
+    <button id="btn_sayang" onclick="alert('yeeeeaayyy lovee youuu sayaaangggg tapii pastii ke booongg pasti kee ga sayang akuuu')">Sayang</button>
+
+    <button id="btn_gaa" onclick="gaa_sayang(this)" style="position:absolute;">Gaa sayangg</button>
+
+    <script>
+        function gaa_sayang(id) {
+            var maxW = window.innerWidth - 100;
+            var maxH = window.innerHeight - 100;
+
+            var x = Math.floor(Math.random() * maxW);
+            var y = Math.floor(Math.random() * maxH);
+
+            id.style.left = x + "px";
+            id.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
